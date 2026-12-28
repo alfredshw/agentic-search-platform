@@ -1,4 +1,4 @@
-# AI Search Hub
+# Enterprise Agentic Search Hub
 
 **Build many versions of a RAG pipeline, run them on the same questions, and see which one is really better, and why.**
 
